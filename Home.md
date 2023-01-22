@@ -6,3 +6,6 @@ Welcome to the ArducibleArcadeGame wiki!
 [Hardware Petanque machine](https://www.tiktok.com/@petanque_game/video/7190828972421287174)
 
 [Hardware](https://www.tiktok.com/@petanque_game/video/7175825088443403526)
+
+[https://www.tiktok.com/@petanque_game/video/7170410739390352646](Short démo)
+[Démo 2](https://www.tiktok.com/@petanque_game/video/7170033287166020869)
